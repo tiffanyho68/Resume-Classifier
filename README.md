@@ -1,4 +1,3 @@
 Project Demo: https://youtu.be/3YEI-1tER9Y <br/>
 
-• Implemented a model with Python that predicts the job type of resumes through the use of a Naive Bayes classifier and a training set consisting of various resume types
-
+Built a Naive Bayes classifier in Python to predict job category from resume text, training and evaluating the model on a labeled multi-class dataset spanning diverse job types
